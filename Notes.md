@@ -1,5 +1,9 @@
 # Notes
 
+For New York immigration coalition, to be used by +- 50 employees. 
+
+Authentication. Some users may update (populate) database, but others not necessarily. 
+
 Searchable database by county and policy topic, keywords and date
 Database should be easy to use and be used by lots of people 
 
